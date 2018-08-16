@@ -6,4 +6,6 @@ This wiki is all about getting you up-to-speed building voice applications in py
 
 If you have any problems or questions, feel free to open [issue](https://github.com/jim-schwoebel/voicebook/issues). 
 
+Cheers, 
+
 -Jim
