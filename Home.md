@@ -1,4 +1,4 @@
-Welcome to the intro_to_voicecomputing_book wiki!
+Welcome to the #Voicebook wiki!
 
 ![](https://media.giphy.com/media/2vjOYEirHFRjdZvhWR/giphy.gif)
 
